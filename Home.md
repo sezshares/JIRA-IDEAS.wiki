@@ -13,7 +13,7 @@ Set up GitHub interactions:
 * Release information is published back from GH to JIRA and issue is delivered (transition)
 * Tags we can send through?
 
-Assignees- How best to use/activate? Is this a feed through from GH for this? Is this even required?
+Assignees- How best to use/activate? Is this a feed through from GH for this? Is this even required? Whose responsibilities? 
 
 Survey IBU Team - Visualisation of JIRA information, GH stuff etc. (See request from Hugh)
 (Request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time?)
@@ -21,6 +21,13 @@ Survey IBU Team - Visualisation of JIRA information, GH stuff etc. (See request 
 Velocity - How does JIRA use the tasks estimator to work out what can be achieved in a sprint?
 
 Sprints - How best to manage a variety of clients (and their tasks) within a sprint?
+
+Chore - How to update the workflow to reflect this type of issue will required a closed status rather than QA -> Delivered?
+
+QA to staging without PR - Need to come up with workflow and status for the issue cases that require testing before PR because a dev is unsure.
+
+Awaiting client - Need to develop a tag maybe for this? (Task could be sitting at any stage with this tag?)
+
 
 ## Clients
 
@@ -37,5 +44,4 @@ Client workflow:
 
 Set up Sonia, Stef, Nick, David (?) in JIRA as Client Stakeholders
 Set up a default JIRA home view
-
 
