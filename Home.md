@@ -12,7 +12,9 @@ Set up GitHub interactions:
 * GH interactions (which?) transition JIRA through workflow
 * Release information is published back from GH to JIRA and issue is delivered (transition)
 * Tags we can send through?
-* Resolutions - How best to use.
+* Resolutions - How best to use? Do we even need them?
+
+#screens within JIRA - Not currently working. Do we need to activate? What info needs to be manual (not GitHub)?
 
 Assignees- How best to use/activate? Is this a feed through from GH for this? Is this even required? Whose responsibilities? 
 
@@ -45,4 +47,3 @@ Client workflow:
 
 Set up Sonia, Stef, Nick, David (?) in JIRA as Client Stakeholders
 Set up a default JIRA home view
-
