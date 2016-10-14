@@ -12,6 +12,7 @@ Set up GitHub interactions:
 * GH interactions (which?) transition JIRA through workflow
 * Release information is published back from GH to JIRA and issue is delivered (transition)
 * Tags we can send through?
+* Resolutions - How best to use.
 
 Assignees- How best to use/activate? Is this a feed through from GH for this? Is this even required? Whose responsibilities? 
 
