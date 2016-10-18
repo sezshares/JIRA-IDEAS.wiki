@@ -20,7 +20,7 @@
 * Sonia (sonia.tokio)
 * Stef (Stef.tokio)
 * Jane
-* Kim
+* Kim (kim.tokio)
 * Veri
 * AMS Group
 * World2Cover (TBA)
@@ -32,7 +32,7 @@
 
 
 ### Things to do:
-* Set up new people
+* Set up new people (Still need to do Jane and Veri - confirm on whether they (and Kim) are service desk only)
 * Set up Real Board
 * Set up Velosure Board
 * Set up World2Cover Security Level
