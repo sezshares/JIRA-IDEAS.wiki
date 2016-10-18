@@ -43,6 +43,7 @@ Not required:
 * ~~Set up new people~~
 * Set up Real Board
 * Set up Velosure Board
+* Set up TIP Board
 * Login as people and add boards to their views
 * Set up World2Cover Security Level
 * Set up World2Cover Group
