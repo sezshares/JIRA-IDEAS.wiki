@@ -5,6 +5,7 @@
 * Client stakeholder role
 * Woolworths General Dashboard
 
+
 #### Hollard 
 * Orion Riggs - Hollard Head of Corporate Partners
 * Orion.riggs
@@ -15,9 +16,9 @@
 * Custom dashboard (either a combination of the three or all highlighted in side panel
 
 ### Tokio
-* Nick 
-* Sonia
-* Stef
+* Nick (nick.tokio)
+* Sonia (sonia.tokio)
+* Stef (Stef.tokio)
 * Jane
 * Kim
 * Veri
