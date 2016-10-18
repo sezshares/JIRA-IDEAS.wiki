@@ -42,9 +42,11 @@ Not required:
 ### Things to do:
 * ~~Set up new people~~
 * Set up Real Board
-* Set up Velosure Board
-* Set up TIP Board
-* Login as people and add boards to their views
-* Set up World2Cover Security Level
-* Set up World2Cover Group
-* Set up World2Cover Board
+* Set up dashboards:
+** Real
+** Velosure
+** Travel Insurance Plus
+** World2Cover
+* Login as people (Sonia, Nick, Stef, Orion) and add dashboards to their views
+* Set up World2Cover Security Level (?Service desk?)
+* Set up World2Cover Group (?Service desk?)
