@@ -16,23 +16,30 @@
 * Custom dashboard (either a combination of the three or all highlighted in side panel
 
 ### Tokio
-* Nick (nick.tokio)
-* Sonia (sonia.tokio)
-* Stef (Stef.tokio)
-* Jane
-* Kim (kim.tokio)
-* Veri
+Groups:  
 * AMS Group
+* Tokio Group
 * World2Cover (TBA)
+
+Required:  
+* Nick (nick.tokio) - Current Product Manager - Will be leaving
+* Sonia (sonia.tokio) - Project/Account manager 
+* Stef (Stef.tokio) - Customer service 
+
 * Client stakeholder role
-* AMS General Dashboard
+* AMS General Dashboard  
+
+Not required:  
+* Lyn - Head of travel - Not needed currently
+* Kim (kim.tokio - deactivated) - Claims
+* Veri - IT  
 
 ### Velosure
 * TBC
 
 
 ### Things to do:
-* Set up new people (Still need to do Jane and Veri - confirm on whether they (and Kim) are service desk only)
+* -Set up new people-
 * Set up Real Board
 * Set up Velosure Board
 * Set up World2Cover Security Level
