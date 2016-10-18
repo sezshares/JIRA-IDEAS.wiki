@@ -5,7 +5,8 @@ For username use first name.brand name or first name. surname for username (save
 DO NOT send them a set password email.  
 
 ### Add to Groups
-Click on "groups" - usually 2nd in list below user management admin area. 
+You can just click "add group" in their profile. But you will need to know the name of the group.
+Otherwise, click on "groups" - usually 2nd in list below user management admin area. 
 Choose correct group and add user to group/s. Groups are associated with the appropriate security level for viewing boards and issues.  
 
 ### Add to IBU project as a Client-Stakeholder
