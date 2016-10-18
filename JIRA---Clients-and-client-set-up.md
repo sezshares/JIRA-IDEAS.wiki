@@ -21,7 +21,6 @@
 * Jane
 * Kim
 * Veri
-
 * AMS Group
 * World2Cover (TBA)
 * Client stakeholder role
@@ -32,9 +31,9 @@
 
 
 ### Things to do:
-Set up new people
-Set up Real Board
-Set up Velosure Board
-Set up World2Cover Security Level
-Set up World2Cover Group
-Set up World2Cover Board
+* Set up new people
+* Set up Real Board
+* Set up Velosure Board
+* Set up World2Cover Security Level
+* Set up World2Cover Group
+* Set up World2Cover Board
