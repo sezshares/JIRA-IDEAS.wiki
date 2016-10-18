@@ -12,6 +12,7 @@
 * Woolworths Group
 * Real Group
 * Velosure group
+* CHECK regarding TIP????
 * Client stakeholder role
 * Custom dashboard (either a combination of the three or all highlighted in side panel
 
