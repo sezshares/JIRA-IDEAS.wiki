@@ -1,8 +1,8 @@
 ### Create User
-Go to "User management" under the top right "settings" cog.
-Create user (assess whether they will actually require access to Service Desk/Confluence)
-For username use first name.brand name or first name. surname for username (save to one password for the moment)
-DO NOT send them a set password email.
+Go to "User management" under the top right "settings" cog.  
+Create user (assess whether they will actually require access to Service Desk/Confluence). 
+For username use first name.brand name or first name. surname for username (save to one password for the moment). 
+DO NOT send them a set password email.  
 
 ### Add to Groups
 Click on "groups" - usually 2nd in list below user management admin area
