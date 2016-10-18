@@ -39,7 +39,7 @@ Not required:
 
 
 ### Things to do:
-* ~Set up new people~
+* ~~Set up new people~~
 * Set up Real Board
 * Set up Velosure Board
 * Set up World2Cover Security Level
