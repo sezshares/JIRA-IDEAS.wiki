@@ -19,8 +19,7 @@
 ### Tokio
 Groups:  
 * AMS Group
-* Tokio Group
-* World2Cover (TBA)
+* Tokio (Applicable to World2Cover issues, filters, and board)
 
 Required:  
 * Nick (nick.tokio) - Current Product Manager - Will be leaving
@@ -29,6 +28,7 @@ Required:
 
 * Client stakeholder role
 * AMS General Dashboard  
+* World2cover Dashboard
 
 Not required:  
 * Lyn - Head of travel - Not needed currently
@@ -41,12 +41,13 @@ Not required:
 
 ### Things to do:
 * ~~Set up new people~~
-* Set up Real Board
-* Set up dashboards:
-** Real
-** Velosure
-** Travel Insurance Plus
-** World2Cover
-* Login as people (Sonia, Nick, Stef, Orion) and add dashboards to their views
-* Set up World2Cover Security Level (?Service desk?)
-* Set up World2Cover Group (?Service desk?)
+* ~~Set up Real Board~~
+* ~~Set up dashboards:~~
+** ~~Real~~
+** ~~Velosure~~
+** ~~Travel Insurance Plus~~
+** ~~World2Cover~~
+** ~~Travel with Us / Travel with Jane~~
+* ~~Login as people (Sonia, Nick, Stef, Orion) and add dashboards to their views~~
+* ~~World2Cover filters and boards use Tokio Security Level and Group~~
+* Orion Riggs  - Set up for Travel Insurance Plus Security and views?
