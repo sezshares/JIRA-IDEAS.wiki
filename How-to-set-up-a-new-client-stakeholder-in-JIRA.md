@@ -18,6 +18,7 @@ Click on "Add users to a role" (right top).
 Find and add the user you have created to "client-stakeholder" role. 
 
 ### Set up new client-stakeholder user's dashboard
-Login as new user on different web browser to test access. 
+Login as new user on different web browser to test access.
+Add appropriate dashboards to their view.
 
 
