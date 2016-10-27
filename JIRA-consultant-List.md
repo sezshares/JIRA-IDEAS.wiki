@@ -11,6 +11,7 @@
 * Can we have different clients hook into service desk without seeing each others issues?
 * How to add interface widget on the client side?
 * How to connect in "knowledge base"?
+* Workflow
 
 ## Knowledge base
 * How does it work? (How is it the same/different to regular confluence projects?)
@@ -18,7 +19,7 @@
 * Best way to triage and migrate/link service desk tickets in our regular IBUS project and its tickets?
 
 ## Set up Tempo:
-* Can this be set up somehow on Github?
+* Can a widget be set up somehow on Github to API through to JIRA?
 * How does it calculate time spent/time remaining if we use story points to estimate?
 * Can/how user unavailable information (sick/annual leave/training) be added?
 
@@ -30,4 +31,5 @@
 * Eg.  Archived status?
 * Can dragging a card from one particular column assign it to yourself?
 * Can dragging a card into a "current sprint" transition the status? (Not required when sprint is not current)
-
+* Client workflow. Currently the same as ours but should/could it be different? Advice?
+* Dashboard recommendations and configurations (for us, for clients. JIRA and Service Desk)
