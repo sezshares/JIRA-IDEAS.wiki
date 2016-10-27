@@ -22,7 +22,7 @@ See [add link to page here]
 * ~~Tags for testing features~~
 
 ## JIRA Dashboards
-* Visualisation of JIRA information, GH stuff etc. Survey the team - What do they want to see? What do they want the client to know?
+* Visualisation of JIRA information, GH stuff etc. Survey the team - What do they want to see? What do they want the client to know? 
 ** Hugh's request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time? What are the parameters
 ** Burndown
 
