@@ -12,6 +12,7 @@
 * How to add interface widget on the client side?
 * How to connect in "knowledge base"?
 * Workflow
+* (Fields - Can they port from the client side? Name, address, policy no. Also PDF of COI - mandatory? Types of issues.)
 
 ## Knowledge base
 * How does it work? (How is it the same/different to regular confluence projects?)
