@@ -23,8 +23,8 @@ See https://github.com/sezshares/JIRA-IDEAS/wiki/JIRA-consultant-List
 
 ## JIRA Dashboards
 * Visualisation of JIRA information, GH stuff etc. Survey the team - What do they want to see? What do they want the client to know? 
-** Hugh's request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time? What are the parameters
-** Burndown
+* Eg. Hugh's request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time? What are the parameters
+* Eg. Burndown
 
 ## Planning and sprints
 ~~* What filter is the Kanban board for devs using in comparison to the planning board?~~
