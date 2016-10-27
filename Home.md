@@ -37,8 +37,8 @@ See https://github.com/sezshares/JIRA-IDEAS/wiki/JIRA-consultant-List
 
 ## Client workflow:
 * How does a client-stakeholder raise an issue?
-** Should it be the same as service desk requests? Is this the process? (This would involve a separate workflow anyway)
-** Or should is it still within the IBUS project and has a slightly different workflow - Eg. Goes into triage and then an IBU admin assesses and moves appropriate Issues across from 'triage' to 'backlog' or even into a current sprint??
+* Eg. Should it be the same as service desk requests? Is this the process? (This would involve a separate workflow anyway)
+* Eg. Or should is it still within the IBUS project and has a slightly different workflow - Eg. Goes into triage and then an IBU admin assesses and moves appropriate Issues across from 'triage' to 'backlog' or even into a current sprint?? (So far this is what we are doing. But curiously to know what the JIRA consultant suggests.)
 
 ## Service Desk
 * Research how we could have different clients using the service desk via different service desk projects.
