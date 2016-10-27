@@ -5,35 +5,35 @@ Welcome to the JIRA-IDEAS wiki!
 ~~Planning board - Make schmick~~
 ~~Planning Board - Find out from JIRA Consultants (or just research) how I make boards hidden to security levels/roles.~~
 
-Projects - How do the JIRA consultants suggest the projects set up are used? (Currently, all issues in IBUS project.)
+~~Projects - How do the JIRA consultants suggest the projects set up are used? (Currently, all issues in IBUS project.)~~
 
 ## Set up GitHub interactions:
-* Comments are sent through from GH to JIRA
-* GH interactions (which?) transition JIRA through workflow
-* Release information is published back from GH to JIRA and issue is delivered (transition)
-* Tags we can send through?
-* Resolutions - How best to use? Do we even need them?
+See [add link to page in here]
+
+## Set up Tempo interactions
+See [add link to page here]
 
 ## Continue working on JIRA interactions
 * Screens within JIRA - Which scheme? What do I need to change/activate? What info needs to be manual (not GitHub)?
-* Assignees- How best to use/activate? Can dragging a card to a status assign it to yourself? Is there a feed through from GH for this?
-* Chore - How to update the workflow to reflect this type of issue will required a closed status rather than QA -> Delivered?
-* Internal QA (not UAT) without PR - Need to come up with workflow and status for the issue cases that require testing before PR because a dev is unsure.
-* Awaiting client - Need to develop a tag maybe for this? (Task could be sitting at any stage with this tag?) Need to consider workflow.
-* Tags for testing features
+~~* Assignees- How best to use/activate? Can dragging a card to a status assign it to yourself? Is there a feed through from GH for this?~~
+~~* Chore - How to update the workflow to reflect this type of issue will required a closed status rather than QA -> Delivered?~~
+~~* Internal QA (not UAT) without PR - Need to come up with workflow and status for the issue cases that require testing before PR because a dev is unsure.~~
+~~* Awaiting client - Need to develop a tag maybe for this? (Task could be sitting at any stage with this tag?) Need to consider workflow.~~
+~~* Tags for testing features~~
 
 ## JIRA Dashboards
 * Visualisation of JIRA information, GH stuff etc. Survey the team - What do they want to see? What do they want the client to know?
-* Hugh's request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time? What are the parameters
+** Hugh's request: Tally production defects. Is this a visual feed of bug issues raised regarding production, over time? What are the parameters
+** Burndown
 
 ## Planning and sprints
-* What filter is the Kanban board for devs using in comparison to the planning board? 
-* Why don't I have the filters to view the board differently? (Seems locked down)
-* How best to each client backlog in planning view?
-* Is there a view that doesn't involve sprints?
-* Sprints - How best to manage a variety of clients (and their tasks) within a sprint?
-* Velocity - How does JIRA use the tasks estimator to work out what can be achieved in a sprint?
-* Peering - How best to make that work with Sprint Planning (assignees etc)
+~~* What filter is the Kanban board for devs using in comparison to the planning board?~~
+~~* Why don't I have the filters to view the board differently? (Seems locked down)~~
+~~* How best to each client backlog in planning view?~~
+~~* Is there a view that doesn't involve sprints?~~
+~~* Sprints - How best to manage a variety of clients (and their tasks) within a sprint? (Answer is in the filtered views)~~
+* Velocity - How does JIRA use the tasks estimator to work out what can be achieved in a sprint? (Answer: It ~~only starts calculating velocity once sprints are completed.~~
+~~* Peering - How best to make that work with Sprint Planning (assignees etc) (Answer: Add someone as a watcher. Always ensure you tag someone when you comment.)~~
 
 ## Client workflow:
 * How does a client-stakeholder raise an issue?
