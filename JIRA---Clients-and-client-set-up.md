@@ -50,4 +50,3 @@ Not required:
 ** ~~Travel with Us / Travel with Jane~~
 * ~~Login as people (Sonia, Nick, Stef, Orion) and add dashboards to their views~~
 * ~~World2Cover filters and boards use Tokio Security Level and Group~~
-* Orion Riggs  - Set up for Travel Insurance Plus Security and views?
