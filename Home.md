@@ -15,11 +15,11 @@ See [add link to page here]
 
 ## Continue working on JIRA interactions
 * Screens within JIRA - Which scheme? What do I need to change/activate? What info needs to be manual (not GitHub)?
-~~* Assignees- How best to use/activate? Can dragging a card to a status assign it to yourself? Is there a feed through from GH for this?~~
-~~* Chore - How to update the workflow to reflect this type of issue will required a closed status rather than QA -> Delivered?~~
-~~* Internal QA (not UAT) without PR - Need to come up with workflow and status for the issue cases that require testing before PR because a dev is unsure.~~
-~~* Awaiting client - Need to develop a tag maybe for this? (Task could be sitting at any stage with this tag?) Need to consider workflow.~~
-~~* Tags for testing features~~
+~~* Assignees- How best to use/activate? Can dragging a card to a status assign it to yourself? Is there a feed through from GH for this? ~~
+~~* Chore - How to update the workflow to reflect this type of issue will required a closed status rather than QA -> Delivered? ~~
+~~* Internal QA (not UAT) without PR - Need to come up with workflow and status for the issue cases that require testing before PR because a dev is unsure. ~~
+~~* Awaiting client - Need to develop a tag maybe for this? (Task could be sitting at any stage with this tag?) Need to consider workflow. ~~
+~~* Tags for testing features ~~
 
 ## JIRA Dashboards
 * Visualisation of JIRA information, GH stuff etc. Survey the team - What do they want to see? What do they want the client to know?
