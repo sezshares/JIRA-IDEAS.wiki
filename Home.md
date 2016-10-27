@@ -8,10 +8,10 @@ Welcome to the JIRA-IDEAS wiki!
 ~~Projects - How do the JIRA consultants suggest the projects set up are used? (Currently, all issues in IBUS project.)~~
 
 ## Set up GitHub interactions:
-See [add link to page in here]
+See https://github.com/sezshares/JIRA-IDEAS/wiki/JIRA-consultant-List
 
 ## Set up Tempo interactions
-See [add link to page here]
+See https://github.com/sezshares/JIRA-IDEAS/wiki/JIRA-consultant-List
 
 ## Continue working on JIRA interactions
 * Screens within JIRA - Which scheme? What do I need to change/activate? What info needs to be manual (not GitHub)?
